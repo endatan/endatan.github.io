@@ -7,6 +7,8 @@ author_profile: true
 
 ### Journal Articles
 
+Soleimani, Z., **Tan, E.**, & Hamlin, J. K. (2026). Temporal dynamics of infants’ sociomoral evaluations: Evidence for a sustained neural response to antisocial agents. _Developmental Cognitive Neuroscience_, 101865. [📄](https://doi.org/10.1016/j.dcn.2026.101865) 
+
 **Tan, E.**, Van de Vondervoort, J. W., Dhaliwal, J., Aknin, L. B., & Hamlin, J. K. (2026). Toddlers are happier giving to others than to themselves. _Developmental Science_, 29(3), e70171. [📄](https://doi.org/10.1111/desc.70171) 
 
 Wang, Y., Colomer, M., Hwang, H. G., **Tan, E**., Fox, N. A., & Woodward, A. (2026). Language exposure predicts infants’ neural processing of others’ actions based on language group. _Developmental Cognitive Neuroscience_, 77, 101645. [📄](https://doi.org/10.1016/j.dcn.2025.101645)
